@@ -1,0 +1,14 @@
+
+# Core libraries for automation
+selenium
+pytest
+
+# Optional, but highly recommended for managing browser drivers
+# Installs and manages the correct ChromeDriver version automatically
+webdriver-manager
+
+# Optional: If you use a tool to generate HTML reports
+pytest-html
+
+# Optional: If you use allure for richer reporting
+# allure-pytest
