@@ -9,6 +9,7 @@ class CheckoutPage(BasePage):
     FINISH_BTN = (By.ID, "finish")
     COMPLETE_HEADER = (By.CLASS_NAME, "complete-header")
 
+
     def fill_checkout_info(self, first, last, zip_code):
         self.type(self.FIRST_NAME, first)
         self.type(self.LAST_NAME, last)
@@ -20,3 +21,5 @@ class CheckoutPage(BasePage):
 
     def get_confirmation(self):
         return self.get_text(self.COMPLETE_HEADER)
+
+
